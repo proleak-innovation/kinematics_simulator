@@ -1,0 +1,14 @@
+# Development and testing dependencies
+pytest>=6.0
+pytest-cov>=2.10
+black>=21.0
+flake8>=3.8
+mypy>=0.800
+
+# Documentation dependencies
+sphinx>=3.0
+sphinx-rtd-theme>=0.5
+
+# Jupyter notebook support (optional)
+jupyter>=1.0.0
+ipykernel>=5.0.0
